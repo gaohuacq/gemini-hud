@@ -1,0 +1,6 @@
+{
+  "name": "gemini-hud",
+  "version": "0.0.1",
+  "description": "Real-time bottom-sticky HUD for Gemini CLI with per-model quota progress bars",
+  "contextFileName": "GEMINI.md"
+}

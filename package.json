@@ -1,0 +1,20 @@
+{
+  "name": "gemini-hud",
+  "version": "0.0.1",
+  "description": "Real-time bottom-sticky HUD for Gemini CLI with per-model quota bars",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "install-ext": "bash install.sh"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7"
+  }
+}
